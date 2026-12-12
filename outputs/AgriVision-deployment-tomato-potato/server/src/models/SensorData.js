@@ -1,0 +1,1 @@
+import mongoose from 'mongoose'; export default mongoose.model('SensorData',new mongoose.Schema({user:{type:mongoose.Schema.Types.ObjectId,ref:'User'},deviceId:String,temperature:Number,humidity:Number,soilMoisture:Number,lightIntensity:Number,risk:String,recordedAt:{type:Date,default:Date.now}}));

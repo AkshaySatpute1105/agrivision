@@ -1,0 +1,1 @@
+import mongoose from 'mongoose'; export default mongoose.model('Alert',new mongoose.Schema({user:{type:mongoose.Schema.Types.ObjectId,ref:'User'},title:String,description:String,severity:String,isRead:{type:Boolean,default:false}},{timestamps:true}));

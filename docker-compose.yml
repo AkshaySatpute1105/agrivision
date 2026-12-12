@@ -1,0 +1,31 @@
+services:
+  ai:
+    build: ./ai-service
+    environment:
+      AGRIVISION_MODEL_PATH: /models/agrivision.keras
+    volumes:
+      - ai-media:/app/media
+      - ./ai-service/models:/models:ro
+    restart: unless-stopped
+
+  server:
+    build: ./server
+    environment:
+      PORT: 5000
+      MONGO_URI: ${MONGO_URI}
+      JWT_SECRET: ${JWT_SECRET}
+      AI_SERVICE_URL: http://ai:8000
+    depends_on:
+      - ai
+    restart: unless-stopped
+
+  client:
+    build: ./client
+    ports:
+      - "80:80"
+    depends_on:
+      - server
+    restart: unless-stopped
+
+volumes:
+  ai-media:

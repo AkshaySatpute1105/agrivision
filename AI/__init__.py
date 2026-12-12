@@ -1,0 +1,1 @@
+"""Standalone AgriVision AI package."""

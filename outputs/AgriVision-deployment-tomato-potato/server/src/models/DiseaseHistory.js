@@ -1,0 +1,1 @@
+import mongoose from 'mongoose'; export default mongoose.model('DiseaseHistory',new mongoose.Schema({user:{type:mongoose.Schema.Types.ObjectId,ref:'User'},field:String,imageUrl:String,disease:String,crop:String,confidence:Number,severity:String,infection:Number,risk:String,riskScore:Number,healthScore:Number,gradCamUrl:String,recommendation:String},{timestamps:true}));
