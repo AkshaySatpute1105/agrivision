@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client';
 import { BrowserRouter, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import toast, { Toaster } from 'react-hot-toast';
-import { FiActivity, FiAlertTriangle, FiArrowUpRight, FiBell, FiCamera, FiChevronDown, FiCloudRain, FiDroplet, FiDownload, FiGrid, FiHome, FiImage, FiLeaf, FiLogOut, FiMenu, FiMoon, FiMoreHorizontal, FiSearch, FiSettings, FiShield, FiSun, FiThermometer, FiUploadCloud, FiUser, FiWind, FiX } from 'react-icons/fi';
+import { FiActivity, FiAlertTriangle, FiArrowUpRight, FiBell, FiCamera, FiChevronDown, FiCloudRain, FiDroplet, FiDownload, FiGrid, FiHome, FiImage, FiFeather as FiLeaf, FiLogOut, FiMenu, FiMoon, FiMoreHorizontal, FiSearch, FiSettings, FiShield, FiSun, FiThermometer, FiUploadCloud, FiUser, FiWind, FiX } from 'react-icons/fi';
 import './styles.css';
 
 const navItems = [
